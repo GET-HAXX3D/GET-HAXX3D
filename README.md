@@ -34,7 +34,6 @@
         ㅤ<br>
       </th>
     </table>
-ㅤ<br>
 
 <div align="center">
 ㅤ<br>
@@ -50,3 +49,8 @@
         [@THE-TEMPIST](https://github.com/THE-TEMPIST)<br>
         $\color{#45433f}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#d6d0c1}{\textsf{THX}}$<br>
+        ㅤ<br>
+      </th>
+    </table>
+</div>
+ㅤ<br>
