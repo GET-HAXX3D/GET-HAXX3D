@@ -27,7 +27,7 @@
         <img src="https://files.catbox.moe/k9tr38.png" width="~" height="150" alt="BANNER"><br>
         ㅤ<br>
         $\color{#FE2811}{\textsf{<}}$ [haha gayyy](https://github.com/UNLEASH-NOLI) $\color{#FE2811}{\textsf{3}}$<br>
-        $\color{#FE2811}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
+        $\color{#375450}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#FE2811}{\textsf{PAWNS}}$<br>
         [@VlSCARTE](https://github.com/VlSCARTE)ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)<br>
         [@MelodiesofTales](https://github.com/MelodiesofTales)ㅤ[@echo-onslaught](https://github.com/echo-onslaught)<br>
