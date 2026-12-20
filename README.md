@@ -47,7 +47,7 @@
         $\color{#FE2811}{\textsf{NOMINATIONS}}$<br>
         $\color{#375450}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         [@THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤ[@marvelous-pt](https://github.com/marvelous-pt)ㅤ[@juminotown](https://github.com/juminotown)<br>
-        [@pt-fandom](https://github.com/pt-fandom)<br>
+        [@pt-fandom](https://github.com/pt-fandom)ㅤ[@piddlesjet](https://github.com/piddlesjet)ㅤ[@PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)<br>
         $\color{#375450}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#FE2811}{\textsf{THX}}$<br>
         ㅤ<br>
